@@ -1,0 +1,115 @@
+.detail-form {
+    height: 100vh;
+    margin: 0 auto;
+    padding: 40px 0px;
+}
+
+.detail-form__nav {
+    margin: 0 auto;
+    margin-bottom: 30px;
+    width: 60%;
+}
+
+.detail-form__inner {
+    margin: 0 auto;
+    width: 60%;
+}
+
+.detail-form__team{
+    display: flex;
+    justify-content: space-between;
+}
+
+.detail-form__required {
+    color: white;
+    background-color: red;
+    padding: 3px;
+    font-weight: lighter;
+    border: none;
+}
+
+.detail-form__file {
+    width: 100%;
+    height: 40px;
+    display: none;
+}
+
+.detail-form__file-btn {
+    display: inline-block;
+    padding: 3px 5px;
+    background-color: rgb(206, 205, 205);
+    color: black;
+    cursor: pointer;
+    font-weight: lighter;
+    border: 1px solid black;
+    text-align: center;
+    font-size: 15px;
+}
+
+.detail-form__multi-select {
+    color: red;
+}
+
+.detail-form__label {
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+
+.detail-form__group {
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+
+.detail-form__button {
+    display: flex;
+    justify-content: center;
+}
+
+.detail-form__input {
+    width: 100%;
+    height: 40px;
+}
+
+.detail-form__check {
+    width: 16px;
+    height: 16px;
+    appearance: none;
+    border-radius: 50%;
+    margin-left: 30px;
+    border: 2px solid #555;
+    background-color: white;
+    vertical-align: middle;
+}
+
+.detail-form__textarea {
+    width: 100%;
+    height: 60px;
+}
+
+.detail-form__back-btn {
+    display: block;
+    width: 20%;
+    text-decoration: none;
+    text-align: center;
+    line-height: 40px;
+    color: black;
+    background-color: rgb(206, 205, 205);
+    margin-right: 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.detail-form__update-btn {
+    width: 20%;
+    border: none;
+    background-color: rgb(255, 217, 0);
+    padding: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.detail-form__delete-btn{
+    background: none;
+    border: none;
+}

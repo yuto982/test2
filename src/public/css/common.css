@@ -1,0 +1,21 @@
+html,body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.content{
+    background-color: #c3c1c146;
+    padding: 20px;
+}
+
+.header{
+    height: 40px;
+}
+
+.header__heading {
+    margin: 5px 15px;
+    font-size: 24px;
+    color: rgb(251, 220, 17);
+    font-family: Apple Chancery;
+}
